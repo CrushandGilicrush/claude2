@@ -53,7 +53,7 @@ const Juego = (() => {
     if (clave === 'cuadro') estado.cuadroVisto = true;
     if (clave === 'cajon') return Ordenes.examinarCajon();
     if (clave === 'tablero') return Ajedrez.examinar();
-        if (clave === 'comoda') return UI.log(desc + (!estado.pastillaTomada && !estado.inventario.includes('pastilla') ? ' ' + T('comodaPastilla') : ''));
+        if (clave === 'encimera') return UI.log(desc + (!estado.pastillaTomada && !estado.inventario.includes('pastilla') ? ' ' + T('encimeraPastilla') : ''));
     if (clave === 'armario') return UI.log(estado.pasadizo ? T('armarioAbierto') : desc);
     if (clave === 'pastilla' && estado.pastillaTomada) return UI.log(T('pastillaNoQueda'));
     const img = Datos.imagenesObjetos[clave];
