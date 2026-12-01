@@ -84,7 +84,8 @@ const Datos = {
     pasadizoLejano: 'En algún lugar de la casa oyes un sonido extraño, como si una gran roca hubiera sido arrastrada por el suelo ',
     armarioNormal: 'Abres las puertas del armario. Solo hay ropa colgada y un fondo de madera. Un armario normal y corriente.',
     armarioAbierto: 'El armario está abierto de par en par. Tras la ropa ves un hueco oscuro.',
-    comodaPastilla: 'Sobre ella hay una pastilla de color lila con unos símbolos diminutos que no logras distinguir.',
+    encimeraPastilla: 'Junto a la cafetera hay una pastilla de color lila con unos símbolos diminutos que no logras distinguir.',
+   
     pastillaYa: 'Ya te has tomado la pastilla.',
     pastillaSinTener: 'No tienes ninguna pastilla. Si tantas ganas de tienes de tomarte una, sin importante el efecto que pueda provocar en tu cuerpo, deberás buscar una.',
     pastillaNoQueda: 'Ya no queda ninguna pastilla.',
@@ -107,10 +108,10 @@ const Datos = {
   /* Descripciones provisionales de «examinar»: reescribir a gusto. */
   objetos: {
     salon: { sofa: 'Un sofá mullido, con una manta doblada en el brazo.', television: 'Una televisión de pantalla plana. Está apagada. Mejor así; no emiten más que porquería obscena', biblioteca: 'La mayoría de los libros ya los has leído. De entre todos, sobresale el que te estás leyendo ahora: las perversiones de Emily.', radiador: 'Un radiador de hierro, ahora apagado.', luz: 'Una lámpara de pie con luz cálida.', mueble: 'Un mueble antiguo de madera oscura. Encima hay un tablero de ajedrez con una partida a medias.', tablero: 'Un tablero de ajedrez con una partida sin terminar', libro: 'Las perversiones de Emily, primera parte. Un libro que hirió tantas sensibilidades que fue retirado de las librerías al poco de ser publicado. ' },
-    habitacion: { cama: 'La cama deshecha, aún tibia.', armario: 'Un armario de dos puertas, repleto de ropa.', espejo: 'Tu reflejo te devuelve una cara cansada.', comoda: 'Una cómoda de madera con un cajón. Sobre ella hay una pastilla diminuta', pastilla: 'Se trata de una pastilla de color lila. Te la dio tu mejor amiga y aún no sabes qué efectos tiene, pero estás segura de que no servirá para quitar el dolor de cabeza', cajon: 'Un cajón de la cómoda.' },
+    habitacion: { cama: 'La cama deshecha, aún tibia.', armario: 'Un armario de dos puertas, repleto de ropa.', espejo: 'Tu reflejo te devuelve una cara cansada.', comoda: 'Una cómoda de madera con un cajón. Sobre ella hay una pastilla diminuta',  cajon: 'Un cajón de la cómoda.' },
 
     despacho: { ordenador: 'Un ordenador de sobremesa. Lo mismo que el móvil, pero con pantalla grande.', escritorio: 'Un escritorio muy bien ordenado.', 'juegos de mesa': 'Varias cajas de juegos de mesa, apiladas.', cuadro: 'Un panel lleno de rosas y espinas, con placas numeradas.' },
-    cocina: { cocina: 'Una cocina limpia, sin nada al fuego.', cafetera: 'Una cafetera express, comprada en el último black friday', nevera: 'Una nevera que funciona bien y es poco ruidosa', congelador: 'Un congelador pequeño, con la puerta cubierta de escarcha.', caldera: 'Caldera con panel digital' },
+    cocina: { cocina: 'Una cocina limpia, sin nada al fuego.',  encimera: 'Una encimera de granito oscuro, limpia y despejada.', pastilla: 'Se trata de una pastilla de color lila. Te la dio tu mejor amiga y aún no sabes qué efectos tiene, pero estás segura de que no servirá para quitar el dolor de cabeza', cafetera: 'Una cafetera express, comprada en el último black friday', nevera: 'Una nevera que funciona bien y es poco ruidosa', congelador: 'Un congelador pequeño, con la puerta cubierta de escarcha.', caldera: 'Caldera con panel digital' },
     bano: { inodoro: 'te acercas a revisar el inodoro y detectas lo que parece una pequeña mancha. Al acercarte más compruebas que, escrito con rotulador, pone: Lapso meó aquí. Y te preguntas: ¿quién coño es Lapso? ¿Será algún ligue? poco impacto ha dejado si no me acuerdo de él. Tal vez lo tenga en telegram...', lavabo: 'Un lavabo con el grifo goteando.', espejo: 'un espejo limpio y reluciente', ducha: 'Una ducha con mampara.', mueble: 'Un pequeño mueble con toallas.', toallas: 'junto a las toallas tienes el satisfyer y las compresas.', satisfyer: 'con lo que ha trabajado y aún funciona.' },
     terraza: { macetas: 'Macetas con plantas.  Una abeja revolotea cerca de una flor.', calle: 'Se trata de una calle bastante transitada. La gente parece caminar sin preocupación alguna. Qué afortunados. Vas a la cocina y vuelves a la terraza con un huevo. Y si lo lanzas, ¿alterarás la fortuna de algún viandante? ', huevo: 'Un huevo con forma de... huevo', balcon: 'Se trata de una calle bastante transitada. La gente parece caminar sin preocupación alguna. Qué afortunados. Vas a la cocina y vuelves a la terraza con un huevo. Si lo lanzas, ¿alterarás la fortuna de algún viandante? ', tumbona: 'Una tumbona cómoda, al sol.' }
   },
@@ -390,8 +391,8 @@ const Datos = {
       texto: 'Coges un calabacín de la nevera.', yaTienes: 'Ya tienes el calabacín.' },
     { item: 'rotulador', nombres: /rotulador/, estancia: 'habitacion', requiere: 'cajon',
       bloqueado: 'El cajón está cerrado con llave.', texto: 'Coges el rotulador del cajón.', yaTienes: 'Ya tienes el rotulador.' },
-        { item: 'pastilla', nombres: /pastilla|pildora/, estancia: 'habitacion',
-      texto: 'Coges la pastilla de la cómoda.', yaTienes: 'Ya tienes la pastilla.', fuera: 'No ves ninguna pastilla por aquí.' },
+        { item: 'pastilla', nombres: /pastilla|pildora/, estancia: 'cocina',
+      texto: 'Coges la pastilla de la encimera.', yaTienes: 'Ya tienes la pastilla.', fuera: 'No ves ninguna pastilla por aquí.' },
 
     /* CORREGIDO: faltaba `fuera`, y la indentación lo dejaba fuera de la lista a la vista. */
     { item: 'satisfyer', nombres: /satisfyer/, estancia: 'bano',
