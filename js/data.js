@@ -87,7 +87,7 @@ const Datos = {
     encimeraPastilla: 'Junto a la cafetera hay una pastilla de color lila con unos símbolos diminutos que no logras distinguir.',
    
     pastillaYa: 'Ya te has tomado la pastilla.',
-    pastillaSinTener: 'No tienes ninguna pastilla. Si tantas ganas de tienes de tomarte una, sin importante el efecto que pueda provocar en tu cuerpo, deberás buscar una.',
+    pastillaSinTener: 'No tienes ninguna pastilla. Si tantas ganas de tienes de tomarte una, sin importante el efecto que pueda provocar en tu cuerpo, deberás buscar una. Y cogerla, claro.',
     pastillaNoQueda: 'Ya no queda ninguna pastilla.',
     mazmorraLejos: 'El pasadizo está en el armario de la habitación.',
   },
