@@ -112,7 +112,7 @@ const Juego = (() => {
 
   function mostrarApp(app, texto) {
     estado.app = app;
-    UI.vista(`${titulo()} · ${app === 'life' ? 'Life' : 'Telegram'}`, imagenApp(app));
+    UI.vista(`${titulo()} · ${app === 'life' ? 'Fetlife' : 'Telegram'}`, imagenApp(app));
     UI.log(texto);
   }
 
@@ -121,7 +121,7 @@ const Juego = (() => {
       if (Datos.exigirCafe && !estado.cafeTomado) return UI.log(T('sinCafe'));
       estado.dispositivo = 'movil';   // el móvil siempre está a mano
     }
-    if (/life|red social/.test(cmd)) return mostrarApp('life', T(estado.mensajeLeido ? 'lifeVacio' : 'lifeNuevo'));
+    if (/Fetlife|red social/.test(cmd)) return mostrarApp('life', T(estado.mensajeLeido ? 'lifeVacio' : 'lifeNuevo'));
     if (estado.desbloqueado) return mostrarApp('telegram', estado.mensajeLeido && !estado.contactado ? T('telegramEscribe') : T('telegramListo'));
     UI.vista(`${titulo()} · Telegram`, Datos.imagenes.telegram, true);
     if (!estado.cuadroVisto) return UI.log(T('telegramBloqueado'));
@@ -294,7 +294,7 @@ const Juego = (() => {
     const ajuste = cmd.match(/^([+-])\s*(\d+)\s*[º°]?\s*c?$/);
     if (ajuste) return Ordenes.ajustar(ajuste[1], parseInt(ajuste[2], 10));
     if (Ajedrez.mover(cmd)) return;
-    if (/\b(life|telegram)\b|red social/.test(cmd)) return abrirApp(cmd);
+    if (/\b(Fetlife|telegram)\b|red social/.test(cmd)) return abrirApp(cmd);
     const [verbo, ...resto] = cmd.split(' ');
     const arg = resto.join(' ');
     if (['abrir', 'mirar', 'ver', 'examinar'].includes(verbo) && /mensaje/.test(arg)) return leerMensaje();
