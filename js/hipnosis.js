@@ -145,7 +145,7 @@ La extorsión se alimenta del silencio y del miedo. Tú has recuperado las dos c
 
 Pero esta vez has hecho algo mejor que obedecer o denunciar. Lo has desmontado y te lo has quedado.
 
-Has ganado la partida. `;
+Has ganado la partida. `,
 
   /* Final del tercer comando erróneo. Si lo dejas en null se usa el último final de data.js
      (el de «Has perdido la partida»). Para uno propio, escribe aquí el texto entre comillas invertidas. */
