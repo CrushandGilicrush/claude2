@@ -437,6 +437,80 @@ Apagas el ordenador. Esta vez no vas a responder a su siguiente mensaje. Tu part
     'Dos pruebas. El hielo, el vídeo, la cara que pones cuando algo te sale bien y crees que has terminado. Él no te saca de dudas: «Mañana seguimos». Y tú ya estás pensando qué te pondrá.',
     'Tres. Ya no discutes, ya no preguntas por qué. Cumples y esperas la siguiente orden como quien espera el café de la mañana. Cuando él escribe «bien», te sorprendes sonriendo sola.',
     'Cuatro pruebas y ni una queja. Hasta le has dado tu dirección. Él tarda en contestar y tú miras el móvil cada dos minutos. Cuando por fin llega el mensaje, solo dice: «Falta lo importante».',
-    'Has dejado abierta la puerta de tu casa, te has puesto una venda en los ojos y estás de rodillas junto a la cama. Pasado un rato oyer la puerta cerrarse. Alguien entra en la habitación. Sientes su presencia. Está justo enfrente de ti. Oyes como se desabrocha el pantalón y una voz que te dice -voy a hacer contigo cosas peores de las que aparecen en las fotos. Abre la boca-. Abres la boca... Has perdido la partida.'
+    'Has dejado abierta la puerta de tu casa, te has puesto una venda en los ojos y estás de rodillas junto a la cama.
+
+`Te pones una venda en los ojos y estás de rodillas junto a la cama.
+
+La venda es tuya, un foulard doblado; la idea, suya. «De rodillas y sin ver», escribió, y tú obedeces tan rápido que ni te da tiempo a sentir vergüenza. La casa está en silencio, con esa limpieza de antes de las visitas: la encimera despejada, la terraza barrida, la cama hecha. Solo has deshecho la colcha, y no sabes muy bien por qué.
+
+Esperas. Se te duermen las rodillas, se te afina el oído hasta el punto de oír el radiador, el reloj, la calle. Piensas que igual no viene. Piensas que igual es otra prueba, y que la prueba consiste en quedarte así.
+
+Pasado un rato oyes la puerta cerrarse.
+
+Alguien entra en la habitación. No dice nada. Sientes su presencia, el aire que desplaza, el hueco que ocupa. Está justo enfrente de ti. Oyes cómo se desabrocha el pantalón, la cremallera, la tela cayendo, y una voz que no habías oído nunca y que sin embargo reconoces:
+
+—Voy a hacer contigo cosas peores de las que aparecen en las fotos. Abre la boca.
+
+Abres la boca.
+
+No hay saludo ni miramiento. Te la mete hasta el fondo sin dejar que te prepares y te sujeta la nuca con una mano abierta, para que no puedas retirarte. Tienes que respirar por la nariz, y aun así se te escapa un ahogo que él aprovecha para empujar más. Cuando cree que ya has aprendido el ritmo, te suelta y te deja sola un momento, con la boca abierta y el aire frío en los labios mojados.
+
+—No cierres —dice.
+
+Y vuelve, y esta vez va despacio, a propósito, para que notes cada centímetro y se te haga la boca agua. Te aparta el pelo de la cara, te lo recoge, y en cuanto lo tiene despejado te agarra un mechón y tira hacia atrás hasta que la garganta se te abre entera. Se oye todo: la saliva, tu respiración trabada, el ruido húmedo. Te caen hilos por la barbilla y no te deja limpiártelos.
+
+—Levántate. De espaldas. Al espejo.
+
+Vas a tientas, con las manos por delante, y él te guía con una palmada en la cadera. Te coloca de cara al espejo, a un palmo, y te quita la venda.
+
+La luz te da de lleno. Te ves el pelo revuelto, la barbilla brillante, los ojos llorosos. Él aparece detrás en el reflejo, con la camisa puesta y nada más, y te habla al oído mientras te mira a los ojos en el cristal.
+
+—Mírate. Y cuéntame lo que ves.
+
+—Estoy... hecha un desastre.
+
+—No. Cuéntame lo que ves.
+
+Y tú lo dices, porque es peor callarse. Lo dices con la voz rota y él no te deja bajar la vista ni un segundo. Cuando terminas, te obliga a apoyar las dos manos en el cristal, muy abiertas, y te pega por detrás con la boca en la nuca. El espejo se va empañando en el sitio exacto donde respiras.
+
+Te abre las piernas con la rodilla. Se toma su tiempo, comprobando, y te humilla diciéndolo en voz alta: lo mojada que estás, lo poco que ha hecho falta. Te hace repetirlo.
+
+Luego entra de golpe y te empuja contra el cristal, y el primer empujón te arranca un sonido que no habías oído salir de ti. No espera. Va duro, acompasado, con una mano en tu cadera y la otra en tu pelo, y el espejo se mueve en la pared con un golpecito seco cada vez. Te obliga a mirarte mientras te lo hace, a ver la cara que pones, y cuando apartas los ojos te la devuelve al cristal con dos dedos en la barbilla.
+
+—No te escondas.
+
+Se para solo para sacarte del espejo y llevarte al armario. Te abre las hojas y coge la correa que cuelga del tirador. Te la enrolla en la muñeca sin apretar todavía, y luego te lleva a la cama y te ata las dos manos al barrote del cabecero. La correa queda tensa y tú estirada, con los brazos por encima de la cabeza y el cuerpo entero a su disposición.
+
+—Ahora, mientras te lo hago, me vas a decir tu dirección. Entera. Sin parar.
+
+Y te lo hace, y tú empiezas a recitarla, y cada empujón te parte la frase. Calle, número, piso, puerta. Él espera a que termines para darte un empujón que te saca el aire.
+
+—Otra vez. Que no se te entienda mal.
+
+Y otra vez, y otra, hasta que la dirección de tu casa deja de ser un dato y se convierte en un sonsonete que repites entre jadeos, y él se ríe por lo bajo porque ya no le hace falta preguntarte nada, porque ya se la sabe, porque ya está dentro.
+
+Te suelta las manos cuando empiezas a tirar de la correa sin darte cuenta. Te gira, te pone de costado, y luego boca abajo con una almohada bajo la cadera, y te usa así, sin miramientos, con la cara hundida en la colcha que tú misma no habías querido deshacer. Te aparta el pelo otra vez, no por delicadeza sino para verte la nuca, y te la muerde. Te dice cosas cortas, sucias, en un tono que no admite respuesta: que se te oye desde el pasillo, que así se está bien, que no te muevas, que no te has ganado moverte.
+
+Cuando él acelera, tú ya no piensas en nada. Tienes la boca abierta contra la colcha y un hilo de saliva que se estira hasta la tela. Él termina dentro, hondo, sujetándote con las dos manos para que lo notes entero, y tú te quedas así, sin que te deje darte la vuelta.
+
+Se retira y te deja un momento de bruces, abierta, goteando. Después te toca el tobillo con dos dedos, casi con cariño, y dice:
+
+—Levántate y límpialo.
+
+Y tú te incorporas a duras penas, y vas al espejo, y lo limpias con la mano, y él te mira hacerlo desde la cama sin decir nada.
+
+Luego recoge la correa del barrote, se la enrolla en la mano y la deja sobre la cómoda, junto al cajón que se ha quedado abierto. Se viste sin prisa. Se acerca, te levanta la barbilla con el pulgar y te mira la cara un segundo, como quien revisa un trabajo bien hecho.
+
+—Mañana te digo a qué hora.
+
+Y se va, y oyes la puerta de la calle, y luego nada.
+
+Te quedas de pie en mitad de la habitación, desnuda, con el espejo empañado, la colcha hecha un montón y la correa todavía en la cómoda. La casa vuelve a estar en orden salvo por ti.
+
+Repites la dirección en voz baja, por costumbre.
+
+Has perdido la partida. `
+
+
   ]
 };
