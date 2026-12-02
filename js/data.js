@@ -437,8 +437,6 @@ Apagas el ordenador. Esta vez no vas a responder a su siguiente mensaje. Tu part
     'Dos pruebas. El hielo, el vídeo, la cara que pones cuando algo te sale bien y crees que has terminado. Él no te saca de dudas: «Mañana seguimos». Y tú ya estás pensando qué te pondrá.',
     'Tres. Ya no discutes, ya no preguntas por qué. Cumples y esperas la siguiente orden como quien espera el café de la mañana. Cuando él escribe «bien», te sorprendes sonriendo sola.',
     'Cuatro pruebas y ni una queja. Hasta le has dado tu dirección. Él tarda en contestar y tú miras el móvil cada dos minutos. Cuando por fin llega el mensaje, solo dice: «Falta lo importante».',
-    'Has dejado abierta la puerta de tu casa, te has puesto una venda en los ojos y estás de rodillas junto a la cama.
-
 `Te pones una venda en los ojos y estás de rodillas junto a la cama.
 
 La venda es tuya, un foulard doblado; la idea, suya. «De rodillas y sin ver», escribió, y tú obedeces tan rápido que ni te da tiempo a sentir vergüenza. La casa está en silencio, con esa limpieza de antes de las visitas: la encimera despejada, la terraza barrida, la cama hecha. Solo has deshecho la colcha, y no sabes muy bien por qué.
