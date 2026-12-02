@@ -124,27 +124,8 @@ const Musica = (() => {
   const lista = [
     { titulo: 'Sección 1', archivo: 'audio/presentacion.mp3' },
     { titulo: 'Sección 2', archivo: 'audio/seccion2.mp3' },
-    { titulo: 'Sección 3', archivo: 'audio/entrevista.mp3' },
-    { titulo: 'Locutor 2', archivo: 'audio/2.mp3' },
-    { titulo: 'Tiempo', archivo: 'audio/lapso1.mp3' },
-    { titulo: 'Locutor 3', archivo: 'audio/3.mp3' },
-    { titulo: 'Locutor 4', archivo: 'audio/4.mp3' },
-    { titulo: 'Locutor 5', archivo: 'audio/5.mp3' },
-    { titulo: 'Locutor 6', archivo: 'audio/6.mp3' },
-    { titulo: 'Locutor 7', archivo: 'audio/7.mp3' },
-    { titulo: 'Locutor 8', archivo: 'audio/8.mp3' },
-    { titulo: 'Locutor 9', archivo: 'audio/9.mp3' },
-    { titulo: 'Locutor 10', archivo: 'audio/10.mp3' },
-    { titulo: 'Locutor 11', archivo: 'audio/11.mp3' },
-    { titulo: 'Locutor 12', archivo: 'audio/12.mp3' },
-    { titulo: 'Locutor 13', archivo: 'audio/13.mp3' },
-    { titulo: 'Locutor 14', archivo: 'audio/14.mp3' },
-    { titulo: 'Locutor 15', archivo: 'audio/15.mp3' },
-    { titulo: 'Locutor 16', archivo: 'audio/16.mp3' },
-    { titulo: 'Locutor 17', archivo: 'audio/17.mp3' },
-    { titulo: 'Locutor 18', archivo: 'audio/18.mp3' },
-    { titulo: 'Locutor 19', archivo: 'audio/19.mp3' },
-    { titulo: 'Locutor 20', archivo: 'audio/20.mp3' }
+    { titulo: 'Sección 3', archivo: 'audio/entrevista.mp3' }
+ 
   ];
 
   const ajustes = {
