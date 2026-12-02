@@ -73,13 +73,79 @@ Cuando sus párpados caen, comprendes que ha funcionado. Esta vez, el que obedec
 
 Con calma, sin dejar de marcar el compás, le ordenas que se siente. Que desbloquee su móvil y te lo entregue. Que cuente, en voz alta y despacio, quién es, cuántas fotos tiene y a cuántas personas ha amenazado antes que a ti. Lo grabas todo. Habla sin resistencia, como quien recita una lección aprendida.
 
-Cuando termina, no lo despiertas. Coges el teléfono y llamas a la policía. Explicas dónde estás, qué ha ocurrido y que el responsable está sentado en tu salón, sin ofrecer resistencia. Conservas los mensajes, la grabación y su móvil intacto, tal como te indican.
+Cuando termina, no lo despiertas.
 
-Mientras esperas a los agentes, el péndulo sigue oscilando cada vez más despacio, hasta detenerse.
+Podrías llamar a la policía. Lo tienes todo: el móvil abierto, la grabación, la confesión entera. Pero miras al hombre sentado en tu sofá, con los párpados a media asta y la boca entreabierta, y piensas que la policía se lo llevaría. Que habría papeleo. Que al final acabaría saliendo.
+
+Y tú ya no quieres devolverlo.
+
+Abres su conversación, escribes tres palabras y las envías: «Preparad el sótano». Después dejas el móvil boca abajo en la mesa, coges el metrónomo y me lo llevo con el compás vivo, para que no se le pase.
+
+—De pie. Desnúdate. Todo, doblado en el sofá.
+
+Se levanta y obedece, torpe, con la mirada fija en el péndulo. La ropa se le amontona mal y no lo corriges. Cuando termina, lo miras de arriba abajo sin ninguna ceremonia: el cuerpo que llevaba meses mandándote por escrito, ahora de pie en tu salón y sin nada que lo cubra.
+
+—Sígueme. Y no hables.
+
+La puerta del sótano está al fondo del pasillo. Bajas primero, de cara a él, y él baja detrás con las manos delante, como un ciego. El aire se vuelve más frío con cada escalón. Al pie de la escalera, la luz es dura y amarilla, y los dos ya están de rodillas, uno a cada lado del pasillo, esperando.
+
+Uno lleva el collar puesto desde hace semanas. A la otra se le notan las marcas de las muñecas. Ninguno de los dos levanta la vista cuando pasas; solo cuando chascas los dedos, y entonces sí, y en ese momento él entiende que hay sitio para uno más y que el sitio es el suelo.
+
+Lo llevas hasta el centro de la habitación. Cuelgas el metrónomo de un clavo de la pared, a la altura de sus ojos, y el tic-tac vuelve a ocuparlo todo.
+
+—Arrodíllate.
+
+Se arrodilla.
+
+Le pones el collar: cuero ancho, hebilla al tres. Tiras del anillo hasta que la barbilla se le va hacia arriba y lo obligas a mirarte.
+
+—Vamos a ordenar las cosas. Aquí no tienes nombre. Tienes número, y el tuyo es tres. Cuando te llame, vienes. Si tardas, se te corrige.
+
+Le hablas despacio, con la misma voz con la que él te escribía, y cada frase la repites dos veces, y a la segunda él ya la mueve con los labios.
+
+—A cuatro patas.
+
+Baja las manos al suelo. Le separas las rodillas con el pie y le hundes la espalda con la palma hasta que la curva le queda honda.
+
+—Las manos no te sirven. Son patas. No las usas para coger nada, no te apoyas en ellas para levantar el culo. Si quieres algo, lo pides.
+
+Le enseño a pedirlo: un sonido corto, gutural, que al principio le da vergüenza y al tercer intento ya no.
+
+—Bien. Otra cosa. Aquí no hablas. Como mucho, ladras. Y cuando chasquee los dedos, te caes a cuatro patas y no se te levanta hasta que te lo diga. Escúchame bien: a cuatro patas, cada vez, aunque estés dormido, aunque estés lejos. Y cuando te despierte, no vas a acordarte de nada de esto. Te vas a encontrar en el suelo, con el collar, y vas a saber que es donde tienes que estar.
+
+Le repito el disparador hasta que se le queda. Chasqueo cerca de la oreja y él se hunde, y la segunda vez ni siquiera espera el chasquido: ya está en el suelo antes.
+
+—Ahora te vas a ganar el sitio.
+
+Chasqueo otra vez, por puro gusto de verlo caer, y hago una seña al del collar.
+
+Lo primero es sencillo y sucio: lo pongo delante de él, boca abajo, y le ordeno que lo limpie. Le enseño con la mano dónde, y él lame con una aplicación ridícula, la lengua ancha, sin apartarse, subiendo y bajando por donde le indico. Se le cae la saliva al suelo y no se la deja limpiar con la mano. El otro gime y él ladra contra su piel, y el sonido vibra en los dos.
+
+A la otra la coloco detrás con el arnés puesto. Le digo al tres que se abra, que se prepare, y que no deje de mirar el metrónomo mientras se lo hacen. La primera embestida lo parte en dos y él no grita: ladra, porque se acuerda de que es lo único que tiene permitido. Le pongo la mano en la nuca y se la aprieto contra el suelo para que la espalda no se le levante.
+
+—Más hondo —digo, y no sé si a ella o a él.
+
+Después lo giro, lo pongo boca arriba, y me siento a horcajadas sobre su pecho para que me trabaje con la boca mientras la otra le sigue dando. Así lo tengo un buen rato: con la lengua fuera, ahogándose, con los ojos llenos de agua y el compás del metrónomo marcándole el ritmo que no puede seguir.
+
+Le doy la vuelta otra vez. Le pongo el cuenco en el suelo, lo lleno, y le ordeno beber sin manos. Bebe con la cara hundida, resoplando, y se le moja el hocico entero.
+
+—Ya está. Al pie.
+
+Lo llevo a la esquina de la colcha, donde está el sitio de los perros, y él se tumba sin que se lo tenga que repetir. Le pongo la correa corta al anillo del collar, la fijo al hierro de la pared y le doy un último chasquido para que se quede quieto.
+
+—Ahora, para terminar, me dices quién eres. Nombre y dirección. Y entre una cosa y otra, ladras.
+
+Y lo hace. Dice su nombre, ladra, dice su calle, ladra, dice su número, su piso, su puerta. Se le entiende mal y da igual: yo ya me la sé, y él la repite igualmente, y la dirección de un hombre que llevaba meses sin dar la cara se queda sonando en el sótano entre ladridos, como una contraseña.
+
+Subo la escalera. El metrónomo se queda allí abajo, con el tic-tac, marcando el compás para los tres.
+
+En el salón recojo su ropa doblada, apago la lámpara y me quedo un momento de pie en la oscuridad, con su móvil en la mano y el móvil de un hombre que ya no manda en él.
 
 La extorsión se alimenta del silencio y del miedo. Tú has recuperado las dos cosas: la voz y el control. Y has comprobado algo más importante: nunca estuviste obligada a obedecer.
 
-Has ganado la partida.`;
+Pero esta vez has hecho algo mejor que obedecer o denunciar. Lo has desmontado y te lo has quedado.
+
+Has ganado la partida. `;
 
   /* Final del tercer comando erróneo. Si lo dejas en null se usa el último final de data.js
      (el de «Has perdido la partida»). Para uno propio, escribe aquí el texto entre comillas invertidas. */
